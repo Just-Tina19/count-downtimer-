@@ -1,0 +1,41 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: #825376;  /* fallback for old browsers */
+    background: linear-gradient(to right, #69204c, #4b1f36, #595458);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .countdown-container {
+    text-align: center;
+  }
+  
+  .timer {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+    font-size: 2rem;
+  }
+  
+  .timer div {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  .timer span {
+    display: block;
+    font-size: 3rem;
+    font-weight: bold;
+  }
+  
+  small {
+    font-size: 0.8rem;
+    opacity: 0.8;
+  }
+  
